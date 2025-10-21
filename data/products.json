@@ -1,0 +1,44 @@
+[
+    {
+        "ID": 1,
+        "name": "Monitor",
+        "price": "100 BD",
+        "quantity": 0,
+        "image": "Monitor.png"
+    },
+    {
+        "ID": 2,
+        "name": "Keyboard",
+        "price": "10 BD",
+        "quantity": 10,
+        "image": "keyboard.png"
+    },
+    {
+        "ID": 3,
+        "name": "mouse",
+        "price": "5 BD",
+        "quantity": 2,
+        "image": "white-wireless-mouse.jpg"
+    },
+    {
+        "ID": 4,
+        "name": "tablet",
+        "price": "65 BD",
+        "quantity": 37,
+        "image": "tablet.png"
+    },
+    {
+        "ID": 5,
+        "name": "desk",
+        "price": "80 BD",
+        "quantity": 6,
+        "image": "desk.png"
+    },
+    {
+        "ID": 6,
+        "name": "SSD",
+        "price": "150 BD",
+        "quantity": 5,
+        "image": "SSD.png"
+    }
+]
